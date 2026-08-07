@@ -1,0 +1,12 @@
+#include "amber99sb-ildn.ff/forcefield.itp"
+
+#include "PRIMA1.itp"
+
+#include "topol_Protein_chain_A.itp"
+
+[ system ]
+Protein-PRIMA1 complex
+
+[ molecules ]
+Protein_chain_A     1
+PRIMA1              1
