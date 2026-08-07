@@ -22,3 +22,9 @@ All scripts and selected supporting files are available in this repository.
 
 Repository:
 [https://github.com/RojhanGenomics/tp53-prima1-md-simulation.git]
+
+## Zenodo Archive
+
+This repository is archived on Zenodo:
+
+DOI: https://doi.org/10.5281/zenodo.21835098
