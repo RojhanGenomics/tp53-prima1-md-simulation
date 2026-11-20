@@ -1,0 +1,88 @@
+=== decomposition (full): Sat Oct 10 22:03:29 +0330 2026 ===
+[0] checking input files
+  ok       run1_20ns/md.tpr
+  ok       run1_20ns/md_fixed.xtc
+  ok       index_run1_clean.ndx
+  ok       mmpbsa_complex_3010.top
+  ok       mmpbsa.in
+  ok       mmpbsa_run1_energy.csv
+  ok       analyze_decomp.py
+  ok       tp53_checks.py
+  processes: 1
+
+[1] gmx_MMPBSA decomposition with print_res="all"
+  success (print_res="all")
+
+[2] output files
+-rw-r--r-- 1 mahdieh mahdieh 17544306 Oct 11 00:09 DECOMP.csv
+-rw-r--r-- 1 mahdieh mahdieh   549985 Oct 11 00:09 DECOMP.dat
+-rw-r--r-- 1 mahdieh mahdieh    75512 Oct 11 00:09 ENERGY.csv
+-rw-r--r-- 1 mahdieh mahdieh     6860 Oct 11 00:09 RESULTS.dat
+
+[3] totals still identical to the original run?
+==============================================================================
+  mmpbsa_run1_energy.csv: 201 frames | /home/mahdieh/tp53_md_project/mmpbsa_decomp_full/ENERGY.csv: 201 frames | common frames: 201
+   VDWAALS  max |diff| =    0.000   mean diff =   +0.000   (A mean   -16.479, B mean   -16.479)
+   EEL      max |diff| =    0.000   mean diff =   +0.000   (A mean    -6.966, B mean    -6.966)
+   EPB      max |diff| =    0.000   mean diff =   +0.000   (A mean    15.385, B mean    15.385)
+   ENPOLAR  max |diff| =    0.000   mean diff =   +0.000   (A mean    -2.651, B mean    -2.651)
+   GGAS     max |diff| =    0.000   mean diff =   +0.000   (A mean   -23.444, B mean   -23.444)
+   GSOLV    max |diff| =    0.000   mean diff =   +0.000   (A mean    12.735, B mean    12.735)
+   TOTAL    max |diff| =    0.000   mean diff =   +0.000   (A mean   -10.710, B mean   -10.710)
+
+  VERDICT: IDENTICAL within rounding - same topology, coordinates and settings reproduce the original run
+
+[4] per-residue Delta analysis
+sections found: {'Complex': ['Backbone', 'Sidechain', 'Total'], 'Receptor': ['Backbone', 'Sidechain', 'Total'], 'Ligand': ['Backbone', 'Sidechain', 'Total'], 'DELTAS': ['Backbone', 'Sidechain', 'Total']}
+Delta section: 195 residues (ligand + receptor), 201 frames
+
+SUM CHECK  (per frame: sum over all printed residues of Delta TOTAL  vs  total Delta G)
+   sum of residues             : mean   -8.033
+   total Delta G               : mean  -10.710
+   Delta ENPOLAR (non-polar solvation; the PB decomposition prints 0 for it in every residue): mean   -2.651
+   residues + Delta ENPOLAR - total Delta G : mean +0.026  max |diff| = 0.140 kcal/mol over 201 frames
+   -> CONSISTENT: residues + the (non-decomposed) non-polar term add up to the total Delta G
+
+LIGAND (complex - ligand):
+   L:B:UNL:291    total    -5.61 +-  0.12 (SEM)   vdW   -8.24  ele    -3.48  polar    6.11  nonpolar   0.00   contact    n/a
+
+MOST FAVOURABLE receptor residues (Delta = effect of the ligand on that residue), top 15:
+   R:A:ARG:110    total    -0.54 +-  0.05 (SEM)   vdW   -0.69  ele    -1.27  polar    1.42  nonpolar   0.00   contact  45.4%
+   R:A:PHE:113    total    -0.49 +-  0.03 (SEM)   vdW   -0.79  ele    -0.06  polar    0.36  nonpolar   0.00   contact  81.0%
+   R:A:PHE:270    total    -0.48 +-  0.02 (SEM)   vdW   -0.59  ele     0.00  polar    0.11  nonpolar   0.00   contact  44.2%
+   R:A:LEU:111    total    -0.31 +-  0.06 (SEM)   vdW   -1.07  ele    -0.79  polar    1.55  nonpolar   0.00   contact  94.9%
+   R:A:GLY:112    total    -0.29 +-  0.02 (SEM)   vdW   -0.39  ele    -0.06  polar    0.16  nonpolar   0.00   contact  41.1%
+   R:A:THR:102    total    -0.19 +-  0.02 (SEM)   vdW   -0.46  ele    -0.16  polar    0.43  nonpolar   0.00   contact  61.1%
+   R:A:TYR:126    total    -0.14 +-  0.04 (SEM)   vdW   -0.93  ele    -0.06  polar    0.84  nonpolar   0.00   contact  92.1%
+   R:A:TRP:146    total    -0.12 +-  0.01 (SEM)   vdW   -0.12  ele     0.04  polar   -0.04  nonpolar   0.00   contact   3.8%
+   R:A:PRO:128    total    -0.11 +-  0.01 (SEM)   vdW   -0.12  ele    -0.03  polar    0.03  nonpolar   0.00   contact   3.6%
+   R:A:GLN:104    total    -0.10 +-  0.01 (SEM)   vdW   -0.21  ele    -0.07  polar    0.18  nonpolar   0.00   contact  23.5%
+   R:A:GLN:144    total    -0.10 +-  0.01 (SEM)   vdW   -0.05  ele    -0.02  polar   -0.03  nonpolar   0.00   contact   0.7%
+   R:A:GLU:271    total    -0.07 +-  0.01 (SEM)   vdW   -0.04  ele    -0.40  polar    0.37  nonpolar   0.00   contact   0.0%
+   R:A:PHE:109    total    -0.06 +-  0.01 (SEM)   vdW   -0.10  ele     0.07  polar   -0.03  nonpolar   0.00   contact   0.5%
+   R:A:ASN:131    total    -0.06 +-  0.03 (SEM)   vdW   -0.38  ele    -0.20  polar    0.53  nonpolar   0.00   contact  37.3%
+   R:A:ILE:255    total    -0.05 +-  0.00 (SEM)   vdW   -0.05  ele     0.01  polar   -0.02  nonpolar   0.00   contact   0.0%
+
+LEAST FAVOURABLE (opposing binding), top 8:
+   R:A:ASN:268    total     0.61 +-  0.06 (SEM)   vdW   -1.02  ele    -1.30  polar    2.93  nonpolar   0.00   contact  87.5%
+   R:A:SER:269    total     0.60 +-  0.04 (SEM)   vdW   -0.53  ele    -0.35  polar    1.49  nonpolar   0.00   contact  78.7%
+   R:A:ARG:267    total     0.03 +-  0.01 (SEM)   vdW   -0.06  ele     0.07  polar    0.02  nonpolar   0.00   contact   0.0%
+   R:A:TYR:234    total     0.01 +-  0.00 (SEM)   vdW   -0.01  ele     0.00  polar    0.01  nonpolar   0.00   contact   0.0%
+   R:A:ARG:213    total     0.01 +-  0.00 (SEM)   vdW    0.00  ele     0.10  polar   -0.09  nonpolar   0.00   contact   0.0%
+   R:A:THR:231    total     0.01 +-  0.00 (SEM)   vdW   -0.00  ele     0.01  polar   -0.00  nonpolar   0.00   contact   0.0%
+   R:A:ILE:254    total     0.01 +-  0.00 (SEM)   vdW   -0.02  ele     0.00  polar    0.02  nonpolar   0.00   contact   0.0%
+   R:A:ALA:159    total     0.01 +-  0.00 (SEM)   vdW    0.00  ele     0.02  polar   -0.01  nonpolar   0.00   contact   0.0%
+
+BREAKDOWN of the mean total Delta G (kcal/mol):
+   ligand (complex - ligand)         :    -5.61
+   sum of the 194 receptor residues        :    -2.42
+   non-polar solvation (not decomposed):    -2.65
+   total Delta G (same frames)       :   -10.71
+   receptor residues with |mean| > 2 SEM and > 0.1 kcal/mol: 11  (A:ARG:110, A:PHE:113, A:PHE:270, A:LEU:111, A:GLY:112, A:THR:102, A:TYR:126, A:TRP:146, A:PRO:128, A:SER:269 ...)
+
+WARNING LIST: residues with |Delta| > 2 kcal/mol but contact occupancy < 10% (indirect / long-range electrostatic or solvation effect, NOT a direct contact): 0
+
+written: /home/mahdieh/tp53_md_project/mmpbsa_decomp_full/decomp_delta_summary.csv
+
+=== finished: Sun Oct 11 00:09:51 +0330 2026 ===
+Send me: /home/mahdieh/tp53_md_project/mmpbsa_decomp_full/decomp_report.txt

@@ -1,0 +1,12 @@
+Term,Value (kcal/mol),Uncertainty
+dE_vdW,-16.48,SD 2.96
+dE_ele,-6.97,SD 4.82
+dG_PB,15.39,SD 4.51
+dG_nonpolar,-2.65,SD 0.29
+dG_gas,-23.44,SD 5.94
+dG_solv,12.73,SD 4.32
+dG_MM-PBSA,-10.71,SD 2.77
+-T*dS (last 25 % of frames),10.72,95 % CI [6.6; 12.0]
+-T*dS (all frames),13.71,95 % CI [9.5; 14.9]
+dG_eff (last 25 %),-0.31,95 % CI [-4.5; 0.8]
+dG_eff (all frames),3.00,95 % CI [-1.2; 3.9]

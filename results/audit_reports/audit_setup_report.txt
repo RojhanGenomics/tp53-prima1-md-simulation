@@ -1,0 +1,127 @@
+====================================================================================================
+A. COMPOSITION OF THE SIMULATED SYSTEMS (from the .tpr and the first trajectory frame)
+====================================================================================================
+                                                      Run1                  Run2                  Run3                  Run4               NegCtrl
+* total atoms                                        46082                 46082                 46082                 46082                 46170
+* protein atoms                                       3010                  3010                  3010                  3010                  2999
+  protein residues                                     194                   194                   194                   194                   194
+* n SOL                                              14346                 14346                 14346                 14346                 14381
+* n CL                                                   5                     5                     5                     5                     6
+  n NA                                                   0                     0                     0                     0                     0
+  n ZN                                                   1                     1                     1                     1                     1
+* ligand residue(s)                                    UNL                   UNL                   UNL                   UNL                   QNC
+* atoms of UNL                                          28                    28                    28                    28                     -
+* net charge (e)                                       0.0                   0.0                   0.0                   0.0                 0.017
+* protein net charge (e)                               3.0                   3.0                   3.0                   3.0                 4.017
+* box edge frame 0 (nm)                  7.731x7.731x7.731     7.731x7.731x7.731     7.731x7.731x7.731     7.731x7.731x7.731     7.738x7.738x7.738
+* protein-to-wall gap, frame 0 (nm)                  1.466                 1.466                 1.466                 1.466                 1.451
+  trajectory frames                                   2001                  2019                  2015                  2001                  2001
+* atoms of QNC                                           -                     -                     -                     -                    21
+  (* = differs between systems; Methods say: 46,082 atoms, 5 Cl-, 194 residues / 3010 protein atoms, 7.72-nm cubic box, 1.2-nm minimum solute-wall distance)
+
+====================================================================================================
+B. MD PARAMETERS STORED IN THE .tpr FILES (gmx dump)
+====================================================================================================
+                                                Run1                  Run2                  Run3                  Run4               NegCtrl                   npt                   nvt
+  integrator                                      md                    md                    md                    md                    md                    md                    md
+  dt                                           0.002                 0.002                 0.002                 0.002                 0.002                 0.002                 0.002
+* nsteps                                    25000000              25000000              25000000              10000000              10000000                 50000                 50000
+* continuation                                  true                 false                 false                 false                  true                  true                 false
+  comm-mode                                   Linear                Linear                Linear                Linear                Linear                Linear                Linear
+  tcoupl                                   V-rescale             V-rescale             V-rescale             V-rescale             V-rescale             V-rescale             V-rescale
+* nsttcouple                                      10                    10                    10                    10                    20                    10                    10
+* pcoupl                           Parrinello-Rahman     Parrinello-Rahman     Parrinello-Rahman     Parrinello-Rahman     Parrinello-Rahman     Parrinello-Rahman                    No
+  pcoupltype                               Isotropic             Isotropic             Isotropic             Isotropic             Isotropic             Isotropic             Isotropic
+* nstpcouple                                      10                    10                    10                    10                    20                    10                    -1
+* tau-p                                            2                     2                     2                     2                     2                     2                     1
+  cutoff-scheme                               Verlet                Verlet                Verlet                Verlet                Verlet                Verlet                Verlet
+  coulombtype                                    PME                   PME                   PME                   PME                   PME                   PME                   PME
+  rcoulomb                                         1                     1                     1                     1                     1                     1                     1
+  vdw-modifier                       Potential-shift       Potential-shift       Potential-shift       Potential-shift       Potential-shift       Potential-shift       Potential-shift
+  rvdw                                             1                     1                     1                     1                     1                     1                     1
+  DispCorr                                  EnerPres              EnerPres              EnerPres              EnerPres              EnerPres              EnerPres              EnerPres
+  fourierspacing                                0.16                  0.16                  0.16                  0.16                  0.16                  0.16                  0.16
+  pme-order                                        4                     4                     4                     4                     4                     4                     4
+  ewald-rtol                                   1e-05                 1e-05                 1e-05                 1e-05                 1e-05                 1e-05                 1e-05
+  constraint-algorithm                         Lincs                 Lincs                 Lincs                 Lincs                 Lincs                 Lincs                 Lincs
+  lincs-order                                      4                     4                     4                     4                     4                     4                     4
+  lincs-iter                                       1                     1                     1                     1                     1                     1                     1
+* ld-seed                                 1545440751           -1344642844            1160006017           -2099059690           -1549908365            -999819588            -665149848
+  nstcalcenergy                                  100                   100                   100                   100                   100                   100                   100
+* nstxout-compressed                            5000                  5000                  5000                  5000                  5000                     0                  5000
+  compressed-x-precision                        1000                  1000                  1000                  1000                  1000                  1000                  1000
+* nstlist                                         10                    10                    10                    10                    20                    10                    10
+* rlist                                            1                     1                     1                     1                 1.027                     1                     1
+* ref-t                                      300 300               300 300               300 300               300 300               300 300               300 300                   300
+* tau-t                                      0.1 0.1               0.1 0.1               0.1 0.1               0.1 0.1               0.1 0.1               0.1 0.1                   0.1
+* nrdf                               7615.76 86088.2       7615.76 86088.2       7615.76 86088.2       7546.76 86157.2       7519.76 86351.2       7615.76 86088.2                 93676
+* ref-p                        ref-p[ 0]={ 1.00000e+ ref-p[ 0]={ 1.00000e+ ref-p[ 0]={ 1.00000e+ ref-p[ 0]={ 1.00000e+ ref-p[ 0]={ 1.00000e+ ref-p[ 0]={ 1.00000e+ ref-p[ 0]={ 0.00000e+
+  run length of Run1: nsteps x dt = 50000.0 ps
+  run length of Run2: nsteps x dt = 50000.0 ps
+  run length of Run3: nsteps x dt = 50000.0 ps
+  run length of Run4: nsteps x dt = 20000.0 ps
+  run length of NegCtrl: nsteps x dt = 20000.0 ps
+  run length of npt: nsteps x dt = 100.0 ps
+  run length of nvt: nsteps x dt = 100.0 ps
+
+====================================================================================================
+C. METHODS STATEMENTS vs THE .tpr FILES OF THE PRODUCTION RUNS
+====================================================================================================
+  PASS  Run1     leap-frog MD integrator: tpr says md
+  PASS  Run2     leap-frog MD integrator: tpr says md
+  PASS  Run3     leap-frog MD integrator: tpr says md
+  PASS  Run4     leap-frog MD integrator: tpr says md
+  PASS  NegCtrl  leap-frog MD integrator: tpr says md
+  PASS  Run1     2-fs time step: tpr says 0.002
+  PASS  Run2     2-fs time step: tpr says 0.002
+  PASS  Run3     2-fs time step: tpr says 0.002
+  PASS  Run4     2-fs time step: tpr says 0.002
+  PASS  NegCtrl  2-fs time step: tpr says 0.002
+  PASS  Run1     V-rescale thermostat: tpr says V-rescale
+  PASS  Run2     V-rescale thermostat: tpr says V-rescale
+  PASS  Run3     V-rescale thermostat: tpr says V-rescale
+  PASS  Run4     V-rescale thermostat: tpr says V-rescale
+  PASS  NegCtrl  V-rescale thermostat: tpr says V-rescale
+  PASS  Run1     Parrinello-Rahman barostat (production): tpr says Parrinello-Rahman
+  PASS  Run2     Parrinello-Rahman barostat (production): tpr says Parrinello-Rahman
+  PASS  Run3     Parrinello-Rahman barostat (production): tpr says Parrinello-Rahman
+  PASS  Run4     Parrinello-Rahman barostat (production): tpr says Parrinello-Rahman
+  PASS  NegCtrl  Parrinello-Rahman barostat (production): tpr says Parrinello-Rahman
+  PASS  Run1     PME electrostatics: tpr says PME
+  PASS  Run2     PME electrostatics: tpr says PME
+  PASS  Run3     PME electrostatics: tpr says PME
+  PASS  Run4     PME electrostatics: tpr says PME
+  PASS  NegCtrl  PME electrostatics: tpr says PME
+  PASS  Run1     1.0-nm electrostatic real-space cut-off: tpr says 1
+  PASS  Run2     1.0-nm electrostatic real-space cut-off: tpr says 1
+  PASS  Run3     1.0-nm electrostatic real-space cut-off: tpr says 1
+  PASS  Run4     1.0-nm electrostatic real-space cut-off: tpr says 1
+  PASS  NegCtrl  1.0-nm electrostatic real-space cut-off: tpr says 1
+  PASS  Run1     1.0-nm van der Waals cut-off: tpr says 1
+  PASS  Run2     1.0-nm van der Waals cut-off: tpr says 1
+  PASS  Run3     1.0-nm van der Waals cut-off: tpr says 1
+  PASS  Run4     1.0-nm van der Waals cut-off: tpr says 1
+  PASS  NegCtrl  1.0-nm van der Waals cut-off: tpr says 1
+  ?     Run1     constraints on hydrogen-containing bonds: 'constraints' not found in the dump
+  ?     Run2     constraints on hydrogen-containing bonds: 'constraints' not found in the dump
+  ?     Run3     constraints on hydrogen-containing bonds: 'constraints' not found in the dump
+  ?     Run4     constraints on hydrogen-containing bonds: 'constraints' not found in the dump
+  ?     NegCtrl  constraints on hydrogen-containing bonds: 'constraints' not found in the dump
+  PASS  Run1     LINCS: tpr says Lincs
+  PASS  Run2     LINCS: tpr says Lincs
+  PASS  Run3     LINCS: tpr says Lincs
+  PASS  Run4     LINCS: tpr says Lincs
+  PASS  NegCtrl  LINCS: tpr says Lincs
+  FAIL  Run1     20-ns production: nsteps x dt = 50000.0 ps
+  PASS  Run1     reference temperature 300 K: tpr says 300 300
+  FAIL  Run2     20-ns production: nsteps x dt = 50000.0 ps
+  PASS  Run2     reference temperature 300 K: tpr says 300 300
+  FAIL  Run3     20-ns production: nsteps x dt = 50000.0 ps
+  PASS  Run3     reference temperature 300 K: tpr says 300 300
+  PASS  Run4     20-ns production: nsteps x dt = 20000.0 ps
+  PASS  Run4     reference temperature 300 K: tpr says 300 300
+  PASS  NegCtrl  20-ns production: nsteps x dt = 20000.0 ps
+  PASS  NegCtrl  reference temperature 300 K: tpr says 300 300
+
+TOTAL FAIL: 3  (each FAIL is a place where the Methods text must be corrected, or the run repeated)
+Note: 'differing only in the random seed' cannot be proven from the tpr alone; compare ld-seed/gen-seed above and run your compare_tpr_velocities.py / compare_initial_states.py (they test the velocities directly).

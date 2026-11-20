@@ -1,0 +1,6 @@
+System,Final COM distance at 20.00 ns (nm),Mean ± SD (nm),Maximum (nm),Ligand in pocket contact 0-20 ns (%),10-20 ns (%),Last contact (ns),First stable exit >= 1 ns (ns),Backbone RMSD 10-20 ns (nm)
+Replicate 1,0.42,0.38 ± 0.13,1.02,100.0,100.0,20.00,none,0.220 ± 0.020
+Replicate 2,4.09,1.76 ± 1.58,6.05,52.0,4.4,15.63,10.44,0.194 ± 0.020
+Replicate 3,4.53,1.05 ± 1.05,4.93,68.8,37.7,16.48,14.62,0.170 ± 0.025
+Replicate 4,0.33,0.41 ± 0.09,0.84,100.0,100.0,20.00,none,0.165 ± 0.015
+Quinuclidine (exploratory),2.12,2.81 ± 1.59,6.27,22.8,23.8,17.80,3.39,0.178 ± 0.013

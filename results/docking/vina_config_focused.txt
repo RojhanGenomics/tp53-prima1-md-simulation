@@ -1,0 +1,14 @@
+receptor = receptor.pdbqt
+ligand = PRIMA1.pdbqt
+
+center_x = -6.442
+center_y = 5.694
+center_z = 21.030
+
+size_x = 20.104
+size_y = 20.730
+size_z = 29.533
+
+exhaustiveness = 32
+num_modes = 20
+out = docking_results_focused.pdbqt

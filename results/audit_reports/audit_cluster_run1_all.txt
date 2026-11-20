@@ -1,0 +1,4 @@
+     protein  :  89 clusters (cut-off 0.15 nm, 2001 frames, 3010 atoms) | largest 133 = 6.6 % | top 5 sizes [133, 106, 83, 78, 74] | single-frame clusters 17
+                pairwise RMSD ranges from 0.0839 to 0.3802 nm, average 0.2431 nm (your gmx cluster log for Run1: ranges 0.0740045 to 0.358607, average 0.223499)
+                manuscript: 35 clusters  ->  DIFFERENT
+Note: the number of GROMOS clusters depends on the atom set, the cut-off, the frame set and tie-breaking; if it differs from the manuscript, `gmx cluster -method gromos -cutoff 0.15` on the same frames is the reference (your cluster_run1.log shows what was used).

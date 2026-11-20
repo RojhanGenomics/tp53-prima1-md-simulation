@@ -1,0 +1,20 @@
+[Run1]  /home/mahdieh/tp53_md_project/md.tpr  |  /home/mahdieh/tp53_md_project/run1_20ns/md_fixed.xtc
+     heavy    :  35 clusters (cut-off 0.15 nm, 2001 frames, 1524 atoms) | largest 373 = 18.6 % | top 5 sizes [373, 298, 241, 198, 114] | single-frame clusters 3
+                pairwise RMSD ranges from 0.0722 to 0.3549 nm, average 0.2200 nm (your gmx cluster log for Run1: ranges 0.0740045 to 0.358607, average 0.223499)
+                manuscript: 35 clusters  ->  OK
+                manuscript: largest cluster 16.3 % of the frames  ->  DIFFERENT
+[Run2]  /home/mahdieh/tp53_md_project/md_run2.tpr  |  /home/mahdieh/tp53_md_project/run2_20ns/md_run2_fixed.xtc
+     heavy    :  28 clusters (cut-off 0.15 nm, 2001 frames, 1524 atoms) | largest 354 = 17.7 % | top 5 sizes [354, 350, 267, 214, 172] | single-frame clusters 5
+                pairwise RMSD ranges from 0.0716 to 0.3279 nm, average 0.1973 nm (your gmx cluster log for Run1: ranges 0.0740045 to 0.358607, average 0.223499)
+                manuscript: 24 clusters  ->  DIFFERENT
+[Run3]  /home/mahdieh/tp53_md_project/md_run3.tpr  |  /home/mahdieh/tp53_md_project/run3_20ns/md_run3_fixed.xtc
+     heavy    :  26 clusters (cut-off 0.15 nm, 2001 frames, 1524 atoms) | largest 552 = 27.6 % | top 5 sizes [552, 320, 272, 238, 133] | single-frame clusters 4
+                pairwise RMSD ranges from 0.0698 to 0.3235 nm, average 0.1990 nm (your gmx cluster log for Run1: ranges 0.0740045 to 0.358607, average 0.223499)
+                manuscript: 26 clusters  ->  OK
+[Run4]  /home/mahdieh/tp53_md_project/run4_20ns/md_run4.tpr  |  /home/mahdieh/tp53_md_project/run4_20ns/md_run4_fixed.xtc
+     heavy    :  23 clusters (cut-off 0.15 nm, 2001 frames, 1524 atoms) | largest 561 = 28.0 % | top 5 sizes [561, 451, 332, 127, 115] | single-frame clusters 4
+                pairwise RMSD ranges from 0.0705 to 0.3397 nm, average 0.1880 nm (your gmx cluster log for Run1: ranges 0.0740045 to 0.358607, average 0.223499)
+[NegCtrl]  /home/mahdieh/tp53_md_project/negative_control/v2_correct/md_negctrl.tpr  |  /home/mahdieh/tp53_md_project/negative_control/v2_correct/md_negctrl_final_fixed.xtc
+     heavy    :  31 clusters (cut-off 0.15 nm, 2001 frames, 1519 atoms) | largest 925 = 46.2 % | top 5 sizes [925, 381, 152, 139, 95] | single-frame clusters 6
+                pairwise RMSD ranges from 0.0703 to 0.3098 nm, average 0.1809 nm (your gmx cluster log for Run1: ranges 0.0740045 to 0.358607, average 0.223499)
+Note: the number of GROMOS clusters depends on the atom set, the cut-off, the frame set and tie-breaking; if it differs from the manuscript, `gmx cluster -method gromos -cutoff 0.15` on the same frames is the reference (your cluster_run1.log shows what was used).

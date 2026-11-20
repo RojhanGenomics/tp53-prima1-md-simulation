@@ -1,0 +1,503 @@
+=== audit of how the runs were made: Sun Oct 11 12:29:03 +0330 2026 ===
+
+[1] settings in the .mdp files (file: key = value)
+--- em.mdp  (2026-08-06 10:41)
+nsteps              = 50000
+nstlist             = 1
+--- em_fix.mdp  (2026-08-06 16:39)
+nsteps      = 50000
+nstlist     = 1
+--- ions.mdp  (2026-08-06 10:40)
+nsteps      = 50000
+nstlist     = 1
+--- md.mdp  (2026-08-06 15:13)
+nsteps                  = 5000000   
+nstxout-compressed      = 5000      
+continuation            = yes
+constraints             = h-bonds
+nstlist                 = 20
+tc-grps                 = Protein_ZN_UNL SOL_CL
+tau_t                   = 0.1     0.1
+ref_t                   = 300     300
+pcoupl                  = Parrinello-Rahman
+tau_p                   = 2.0
+gen_vel                 = no
+--- md_run2.mdp  (2026-07-25 16:44)
+nsteps          = 25000000
+nstxout-compressed = 5000
+continuation    = no
+constraints     = h-bonds
+nstlist         = 10
+tc-grps         = Protein_ZN_UNL  SOL_CL
+tau_t           = 0.1             0.1
+ref_t           = 300             300
+pcoupl          = Parrinello-Rahman
+tau_p           = 2.0
+gen_vel         = yes
+gen_temp        = 300
+gen_seed        = -1
+--- md_run3.mdp  (2026-07-30 21:56)
+nsteps          = 25000000
+nstxout-compressed = 5000
+continuation    = no
+constraints     = h-bonds
+nstlist         = 10
+tc-grps         = Protein_ZN_UNL  SOL_CL
+tau_t           = 0.1             0.1
+ref_t           = 300             300
+pcoupl          = Parrinello-Rahman
+tau_p           = 2.0
+gen_vel         = yes
+gen_temp        = 300
+gen_seed        = -1
+--- mdout.mdp  (2026-08-06 17:43)
+define                   = 
+nsteps                   = 50000
+nstxout-compressed       = 0
+nstlist                  = 1
+nsttcouple               = -1
+tc-grps                  = 
+tau-t                    = 
+ref-t                    = 
+pcoupl                   = No
+nstpcouple               = -1
+tau-p                    = 1
+gen-vel                  = no
+gen-temp                 = 300
+gen-seed                 = -1
+constraints              = none
+continuation             = no
+--- negative_control/em.mdp  (2026-08-26 10:12)
+nsteps              = 50000
+nstlist             = 1
+--- negative_control/ions.mdp  (2026-08-26 10:07)
+nsteps = 50000
+--- negative_control/md.mdp  (2026-08-26 11:04)
+nsteps                  = 10000000  
+nstxout-compressed      = 5000      
+continuation            = yes
+constraints             = h-bonds
+nstlist                 = 20
+tc-grps                 = Protein_ZN_QNC SOL_CL
+tau_t                   = 0.1     0.1
+ref_t                   = 300     300
+pcoupl                  = Parrinello-Rahman
+tau_p                   = 2.0
+gen_vel                 = no
+--- negative_control/mdout.mdp  (2026-08-26 11:46)
+define                   = 
+nsteps                   = 10000000
+nstxout-compressed       = 5000
+nstlist                  = 20
+nsttcouple               = -1
+tc-grps                  = Protein_ZN_QNC SOL_CL
+tau_t                    = 0.1     0.1
+ref_t                    = 300     300
+pcoupl                   = Parrinello-Rahman
+nstpcouple               = -1
+tau_p                    = 2.0
+gen_vel                  = no
+gen-temp                 = 300
+gen-seed                 = -1
+constraints              = h-bonds
+continuation             = yes
+--- negative_control/npt.mdp  (2026-08-26 10:57)
+nsteps          = 50000
+continuation    = yes
+constraints     = h-bonds
+nstlist         = 10
+tc-grps         = Protein_ZN_QNC  SOL_CL
+tau_t           = 0.1             0.1
+ref_t           = 300             300
+pcoupl          = Parrinello-Rahman
+tau_p           = 2.0
+gen_vel         = no
+define          = -DPOSRES
+--- negative_control/nvt.mdp  (2026-08-26 10:18)
+define                  = -DPOSRES
+nsteps                  = 50000
+nstxout-compressed      = 5000
+continuation            = no
+constraints             = h-bonds
+nstlist                 = 10
+tc-grps                  = System
+tau_t                    = 0.1
+ref_t                    = 300
+pcoupl                  = no
+gen_vel                 = yes
+gen_temp                = 300
+gen_seed                = -1
+--- negative_control/v2_correct/em.mdp  (2026-08-31 10:00)
+nsteps              = 50000
+nstlist             = 1
+--- negative_control/v2_correct/md.mdp  (2026-08-31 11:20)
+nsteps                  = 10000000  
+nstxout-compressed      = 5000      
+continuation            = yes
+constraints             = h-bonds
+nstlist                 = 20
+tc-grps                 = Protein_ZN_QNC SOL_CL
+tau_t                   = 0.1     0.1
+ref_t                   = 300     300
+pcoupl                  = Parrinello-Rahman
+tau_p                   = 2.0
+gen_vel                 = no
+--- negative_control/v2_correct/mdout.mdp  (2026-08-31 11:20)
+define                   = 
+nsteps                   = 10000000
+nstxout-compressed       = 5000
+nstlist                  = 20
+nsttcouple               = -1
+tc-grps                  = Protein_ZN_QNC SOL_CL
+tau_t                    = 0.1     0.1
+ref_t                    = 300     300
+pcoupl                   = Parrinello-Rahman
+nstpcouple               = -1
+tau_p                    = 2.0
+gen_vel                  = no
+gen-temp                 = 300
+gen-seed                 = -1
+constraints              = h-bonds
+continuation             = yes
+--- negative_control/v2_correct/npt.mdp  (2026-08-31 10:51)
+nsteps          = 50000
+continuation    = yes
+constraints     = h-bonds
+nstlist         = 10
+tc-grps         = Protein_ZN_QNC  SOL_CL
+tau_t           = 0.1             0.1
+ref_t           = 300             300
+pcoupl          = Parrinello-Rahman
+tau_p           = 2.0
+gen_vel         = no
+define          = -DPOSRES
+--- negative_control/v2_correct/nvt.mdp  (2026-08-31 10:00)
+define                  = -DPOSRES
+nsteps                  = 50000
+nstxout-compressed      = 5000
+continuation            = no
+constraints             = h-bonds
+nstlist                 = 10
+tc-grps                  = System
+tau_t                    = 0.1
+ref_t                    = 300
+pcoupl                  = no
+gen_vel                 = yes
+gen_temp                = 300
+gen_seed                = -1
+--- npt.mdp  (2026-07-16 09:13)
+nsteps          = 50000
+continuation    = yes
+constraints     = h-bonds
+nstlist         = 10
+tc-grps         = Protein_ZN_UNL  SOL_CL
+tau_t           = 0.1             0.1
+ref_t           = 300             300
+pcoupl          = Parrinello-Rahman
+tau_p           = 2.0
+gen_vel         = no
+define          = -DPOSRES
+--- nvt.mdp  (2026-08-06 17:09)
+define                  = -DPOSRES
+nsteps                  = 50000
+nstxout-compressed      = 5000
+continuation            = no
+constraints             = h-bonds
+nstlist                 = 10
+tc-grps                  = System
+tau_t                    = 0.1
+ref_t                    = 300
+pcoupl                  = no
+gen_vel                 = yes
+gen_temp                = 300
+gen_seed                = -1
+--- run4_20ns/md_run4.mdp  (2026-09-01 23:44)
+nsteps          = 10000000
+nstxout-compressed = 5000
+continuation    = no
+constraints     = h-bonds
+nstlist         = 10
+tc-grps         = Protein_ZN_UNL  SOL_CL
+tau_t           = 0.1             0.1
+ref_t           = 300             300
+pcoupl          = Parrinello-Rahman
+tau_p           = 2.0
+gen_vel         = yes
+gen_temp        = 300
+gen_seed        = -1
+--- run4_20ns/mdout.mdp  (2026-09-01 23:44)
+define                   = 
+nsteps                   = 10000000
+nstxout-compressed       = 5000
+nstlist                  = 10
+nsttcouple               = -1
+tc-grps                  = Protein_ZN_UNL  SOL_CL
+tau_t                    = 0.1             0.1
+ref_t                    = 300             300
+pcoupl                   = Parrinello-Rahman
+nstpcouple               = -1
+tau_p                    = 2.0
+gen_vel                  = yes
+gen_temp                 = 300
+gen_seed                 = -1
+constraints              = h-bonds
+continuation             = no
+--- test.mdp  (2026-07-15 22:28)
+nsteps = 0
+
+[2] real length of each trajectory (gmx check -f)
+--- md.xtc  (2026-07-25 11:56, 321M)
+Item        #frames Timestep (ps)
+Coords        2001    10
+--- run1_20ns/md.xtc  (2026-07-25 16:30, 321M)
+Item        #frames Timestep (ps)
+Coords        2001    10
+--- run1_20ns/md_fixed.xtc  (2026-08-04 10:47, 359M)
+Item        #frames Timestep (ps)
+Coords        2001    10
+--- md_run2.xtc  (2026-07-29 23:50, 324M)
+Item        #frames Timestep (ps)
+Coords        2019    10
+--- run2_20ns/md_run2.xtc  (2026-07-30 21:51, 324M)
+Item        #frames Timestep (ps)
+Coords        2019    10
+--- run2_20ns/md_run2_fixed.xtc  (2026-08-04 10:49, 355M)
+Item        #frames Timestep (ps)
+Coords        2019    10
+--- md_run3.xtc  (2026-08-04 00:12, 324M)
+Item        #frames Timestep (ps)
+Coords        2015    10
+--- run3_20ns/md_run3.xtc  (2026-08-04 10:06, 324M)
+Item        #frames Timestep (ps)
+Coords        2015    10
+--- run3_20ns/md_run3_fixed.xtc  (2026-08-04 10:50, 355M)
+Item        #frames Timestep (ps)
+Coords        2015    10
+--- run4_20ns/md_run4.xtc  (2026-09-04 11:58, 321M)
+Item        #frames Timestep (ps)
+Coords        2001    10
+--- run4_20ns/md_run4_fixed.xtc  (2026-09-04 12:15, 317M)
+Item        #frames Timestep (ps)
+Coords        2001    10
+--- negative_control/v2_correct/md_negctrl.xtc  (2026-09-04 01:11, 322M)
+Item        #frames Timestep (ps)
+Coords        2001    10
+--- negative_control/v2_correct/md_negctrl_final_fixed.xtc  (2026-09-04 09:50, 317M)
+Item        #frames Timestep (ps)
+Coords        2001    10
+
+[3] how each mdrun ended (log files)
+--- md.log  (2026-07-25 11:56)
+Command line:
+Started mdrun on rank 0 Thu Jul 16 11:53:17 2026
+Command line:
+Started mdrun on rank 0 Wed Jul 22 17:28:33 2026
+Command line:
+Started mdrun on rank 0 Thu Jul 23 16:12:48 2026
+--- run1_20ns/md.log  (2026-07-25 16:30)
+Command line:
+Started mdrun on rank 0 Thu Jul 16 11:53:17 2026
+Command line:
+Started mdrun on rank 0 Wed Jul 22 17:28:33 2026
+Command line:
+Started mdrun on rank 0 Thu Jul 23 16:12:48 2026
+--- md_run2.log  (2026-07-29 23:50)
+Command line:
+Started mdrun on rank 0 Sat Jul 25 16:47:07 2026
+Command line:
+Started mdrun on rank 0 Sun Jul 26 14:23:37 2026
+Command line:
+Started mdrun on rank 0 Mon Jul 27 14:34:58 2026
+--- md_run3.log  (2026-08-04 00:12)
+Command line:
+Started mdrun on rank 0 Thu Jul 30 21:57:15 2026
+Command line:
+Started mdrun on rank 0 Sat Aug  1 14:42:32 2026
+--- run4_20ns/md_run4.log  (2026-09-04 11:58)
+Command line:
+Started mdrun on rank 0 Tue Sep  1 23:45:48 2026
+Command line:
+Started mdrun on rank 0 Wed Sep  2 14:14:40 2026
+	Statistics over 10000001 steps using 100001 frames
+Finished mdrun on rank 0 Fri Sep  4 11:58:36 2026
+--- md_run4.log  (2026-08-06 16:50)
+Command line:
+Started mdrun on rank 0 Thu Aug  6 16:50:12 2026
+--- negative_control/v2_correct/md_negctrl.log  (2026-09-04 01:11)
+Command line:
+Started mdrun on rank 0 Mon Aug 31 11:20:34 2026
+Command line:
+Started mdrun on rank 0 Mon Aug 31 14:45:44 2026
+Command line:
+Started mdrun on rank 0 Tue Sep  1 15:08:11 2026
+--- negative_control/v2_correct/md_negctrl_run.log  (2026-08-31 12:01)
+Binary file negative_control/v2_correct/md_negctrl_run.log matches
+--- negative_control/v2_correct/md_negctrl_resume.log  (2026-09-04 01:11)
+Command line:
+
+[4] tpr files that should describe the same run (gmx check -s1 -s2; first 25 lines of the differences)
+--- md.tpr  vs  run1_20ns/md.tpr
+     Emile Apol      Rossen Apostolov      Paul Bauer     Herman J.C. Berendsen
+    Par Bjelkmar      Christian Blau   Viacheslav Bolnykh     Kevin Boyd    
+ Aldert van Buuren   Rudi van Drunen     Anton Feenstra       Alan Gray     
+  Gerrit Groenhof     Anca Hamuraru    Vincent Hindriksen  M. Eric Irrgang  
+  Aleksei Iupinov   Christoph Junghans     Joe Jordan     Dimitrios Karkoulis
+    Peter Kasson        Jiri Kraus      Carsten Kutzner      Per Larsson    
+  Justin A. Lemkul    Viveca Lindahl    Magnus Lundborg     Erik Marklund   
+    Pascal Merz     Pieter Meulenhoff    Teemu Murtola       Szilard Pall   
+    Sander Pronk      Roland Schulz      Michael Shirts    Alexey Shvetsov  
+   Alfons Sijbers     Peter Tieleman      Jon Vincent      Teemu Virolainen 
+ Christian Wennberg    Maarten Wolf      Artem Zhmurov   
+                           and the project leaders:
+        Mark Abraham, Berk Hess, Erik Lindahl, and David van der Spoel
+the Royal Institute of Technology, Sweden.
+under the terms of the GNU Lesser General Public License
+as published by the Free Software Foundation; either version 2.1
+of the License, or (at your option) any later version.
+  gmx check -s1 md.tpr -s2 run1_20ns/md.tpr
+Note: When comparing run input files, default tolerances are reduced.
+comparing inputrec
+comparing mtop topology
+comparing force field parameters
+comparing molecule types
+comparing atoms
+comparing t_resinfo
+--- md_run2.tpr  vs  run2_20ns/md_run2.tpr
+     Emile Apol      Rossen Apostolov      Paul Bauer     Herman J.C. Berendsen
+    Par Bjelkmar      Christian Blau   Viacheslav Bolnykh     Kevin Boyd    
+ Aldert van Buuren   Rudi van Drunen     Anton Feenstra       Alan Gray     
+  Gerrit Groenhof     Anca Hamuraru    Vincent Hindriksen  M. Eric Irrgang  
+  Aleksei Iupinov   Christoph Junghans     Joe Jordan     Dimitrios Karkoulis
+    Peter Kasson        Jiri Kraus      Carsten Kutzner      Per Larsson    
+  Justin A. Lemkul    Viveca Lindahl    Magnus Lundborg     Erik Marklund   
+    Pascal Merz     Pieter Meulenhoff    Teemu Murtola       Szilard Pall   
+    Sander Pronk      Roland Schulz      Michael Shirts    Alexey Shvetsov  
+   Alfons Sijbers     Peter Tieleman      Jon Vincent      Teemu Virolainen 
+ Christian Wennberg    Maarten Wolf      Artem Zhmurov   
+                           and the project leaders:
+        Mark Abraham, Berk Hess, Erik Lindahl, and David van der Spoel
+the Royal Institute of Technology, Sweden.
+under the terms of the GNU Lesser General Public License
+as published by the Free Software Foundation; either version 2.1
+of the License, or (at your option) any later version.
+  gmx check -s1 md_run2.tpr -s2 run2_20ns/md_run2.tpr
+Note: When comparing run input files, default tolerances are reduced.
+comparing inputrec
+comparing mtop topology
+comparing force field parameters
+comparing molecule types
+comparing atoms
+comparing t_resinfo
+--- md_run3.tpr  vs  run3_20ns/md_run3.tpr
+     Emile Apol      Rossen Apostolov      Paul Bauer     Herman J.C. Berendsen
+    Par Bjelkmar      Christian Blau   Viacheslav Bolnykh     Kevin Boyd    
+ Aldert van Buuren   Rudi van Drunen     Anton Feenstra       Alan Gray     
+  Gerrit Groenhof     Anca Hamuraru    Vincent Hindriksen  M. Eric Irrgang  
+  Aleksei Iupinov   Christoph Junghans     Joe Jordan     Dimitrios Karkoulis
+    Peter Kasson        Jiri Kraus      Carsten Kutzner      Per Larsson    
+  Justin A. Lemkul    Viveca Lindahl    Magnus Lundborg     Erik Marklund   
+    Pascal Merz     Pieter Meulenhoff    Teemu Murtola       Szilard Pall   
+    Sander Pronk      Roland Schulz      Michael Shirts    Alexey Shvetsov  
+   Alfons Sijbers     Peter Tieleman      Jon Vincent      Teemu Virolainen 
+ Christian Wennberg    Maarten Wolf      Artem Zhmurov   
+                           and the project leaders:
+        Mark Abraham, Berk Hess, Erik Lindahl, and David van der Spoel
+the Royal Institute of Technology, Sweden.
+under the terms of the GNU Lesser General Public License
+as published by the Free Software Foundation; either version 2.1
+of the License, or (at your option) any later version.
+  gmx check -s1 md_run3.tpr -s2 run3_20ns/md_run3.tpr
+Note: When comparing run input files, default tolerances are reduced.
+comparing inputrec
+comparing mtop topology
+comparing force field parameters
+comparing molecule types
+comparing atoms
+comparing t_resinfo
+--- md_run4.tpr  vs  run4_20ns/md_run4.tpr
+     Emile Apol      Rossen Apostolov      Paul Bauer     Herman J.C. Berendsen
+    Par Bjelkmar      Christian Blau   Viacheslav Bolnykh     Kevin Boyd    
+ Aldert van Buuren   Rudi van Drunen     Anton Feenstra       Alan Gray     
+  Gerrit Groenhof     Anca Hamuraru    Vincent Hindriksen  M. Eric Irrgang  
+  Aleksei Iupinov   Christoph Junghans     Joe Jordan     Dimitrios Karkoulis
+    Peter Kasson        Jiri Kraus      Carsten Kutzner      Per Larsson    
+  Justin A. Lemkul    Viveca Lindahl    Magnus Lundborg     Erik Marklund   
+    Pascal Merz     Pieter Meulenhoff    Teemu Murtola       Szilard Pall   
+    Sander Pronk      Roland Schulz      Michael Shirts    Alexey Shvetsov  
+   Alfons Sijbers     Peter Tieleman      Jon Vincent      Teemu Virolainen 
+ Christian Wennberg    Maarten Wolf      Artem Zhmurov   
+                           and the project leaders:
+        Mark Abraham, Berk Hess, Erik Lindahl, and David van der Spoel
+the Royal Institute of Technology, Sweden.
+under the terms of the GNU Lesser General Public License
+as published by the Free Software Foundation; either version 2.1
+of the License, or (at your option) any later version.
+  gmx check -s1 md_run4.tpr -s2 run4_20ns/md_run4.tpr
+Note: When comparing run input files, default tolerances are reduced.
+Note: file tpx version 112, software tpx version 119
+comparing inputrec
+inputrec->nsteps (5000000 - 10000000)
+inputrec->nstlist (20 - 10)
+inputrec->bContinuation (1 - 0)
+inputrec->rlist (1.027000e+00 - 1.000000e+00)
+
+[5] your own comparison scripts
+--- python compare_initial_states.py (last 40 lines)
+/home/mahdieh/miniconda3/envs/tp53_md/lib/python3.10/site-packages/MDAnalysis/core/universe.py:150: UserWarning: No coordinate reader found for md.tpr. Skipping this file.
+  warnings.warn('No coordinate reader found for {}. Skipping '
+==============================================================================
+INITIAL TPR STATE COMPARISON
+==============================================================================
+
+### Run1: md.tpr
+Atoms: 46082
+Traceback (most recent call last):
+  File "/home/mahdieh/tp53_md_project/compare_initial_states.py", line 33, in <module>
+    pos = atoms.positions.copy()
+  File "/home/mahdieh/miniconda3/envs/tp53_md/lib/python3.10/site-packages/MDAnalysis/core/groups.py", line 2782, in __getattr__
+    raise NoDataError("This Universe has no coordinates")
+MDAnalysis.exceptions.NoDataError: This Universe has no coordinates
+--- python compare_tpr_velocities.py (last 40 lines)
+
+Run1 vs Run2
+Velocity RMSD       = 1.61491589
+Velocity correlation = -0.00397375
+Speed RMSD          = 1.28758790
+
+Run1 vs Run3
+Velocity RMSD       = 1.61347495
+Velocity correlation = -0.00197779
+Speed RMSD          = 1.28786291
+
+Run1 vs Run4
+Velocity RMSD       = 1.61207126
+Velocity correlation = 0.00386722
+Speed RMSD          = 1.29167854
+
+Run2 vs Run3
+Velocity RMSD       = 1.82532011
+Velocity correlation = 0.00429707
+Speed RMSD          = 1.23177536
+
+Run2 vs Run4
+Velocity RMSD       = 1.83268255
+Velocity correlation = -0.00071868
+Speed RMSD          = 1.23071523
+
+Run3 vs Run4
+Velocity RMSD       = 1.83664726
+Velocity correlation = -0.00499029
+Speed RMSD          = 1.23105040
+
+======================================================================
+PROTEIN + LIGAND VELOCITY COMPARISON
+======================================================================
+Run1: mean speed=1.33718842, SD=0.97932216, max=6.08838534
+Run2: mean speed=1.60652853, SD=1.21255477, max=7.20482951
+Run3: mean speed=1.57868673, SD=1.18419559, max=6.89521602
+Run4: mean speed=1.59975557, SD=1.21228071, max=6.56579138
+
+Done.
+
+=== finished: Sun Oct 11 12:31:08 +0330 2026 ===
+Send me: /home/mahdieh/tp53_md_project/audit_runs_report.txt

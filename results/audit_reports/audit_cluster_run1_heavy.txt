@@ -1,0 +1,4 @@
+     heavy    :  36 clusters (cut-off 0.15 nm, 2001 frames, 1524 atoms) | largest 399 = 19.9 % | top 5 sizes [399, 319, 253, 208, 113] | single-frame clusters 4
+                pairwise RMSD ranges from 0.0717 to 0.3543 nm, average 0.2184 nm (your gmx cluster log for Run1: ranges 0.0740045 to 0.358607, average 0.223499)
+                manuscript: 35 clusters  ->  DIFFERENT
+Note: the number of GROMOS clusters depends on the atom set, the cut-off, the frame set and tie-breaking; if it differs from the manuscript, `gmx cluster -method gromos -cutoff 0.15` on the same frames is the reference (your cluster_run1.log shows what was used).

@@ -1,0 +1,25 @@
+#include "amber99sb-ildn.ff/forcefield.itp"
+
+#include "quinuclidine_atomtypes.itp"
+
+#include "topol_Protein_chain_A.itp"
+
+#include "topol_Ion_chain_A2.itp"
+
+#include "quinuclidine_moltype.itp"
+
+; Include water topology
+#include "amber99sb-ildn.ff/tip3p.itp"
+
+; Include topology for ions
+#include "amber99sb-ildn.ff/ions.itp"
+
+[ system ]
+p53 DBD with quinuclidine (negative control) in water
+
+[ molecules ]
+Protein_chain_A 1
+Ion_chain_A2    1
+quinuclidine     1
+SOL         14385
+CL               6

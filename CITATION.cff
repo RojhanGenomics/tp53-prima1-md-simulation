@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "TP53-PRIMA-1 molecular dynamics simulation: scripts, topologies and analysis"
+version: 2.0.1
+date-released: 2026-11-20
+repository-code: "https://github.com/RojhanGenomics/tp53-prima1-md-simulation"
+authors:
+  - family-names: Rojhannezhad
+    given-names: Mahdieh
+  - family-names: Rojhannezhad
+    given-names: Mahbubeh
+  - family-names: Tashakori
+    given-names: Maryam

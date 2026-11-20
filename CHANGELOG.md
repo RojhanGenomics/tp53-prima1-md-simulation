@@ -1,7 +1,33 @@
 # Changelog
 
-## [Post-submission revision] - 2026-09
+## [2.0.1] - 2026-11-20
 
+Corrections after a post-submission re-analysis of version 2.0.0 (all results re-derived from the raw data; scripts in `analysis_v2/`).
+
+### Corrected
+- **Interaction entropy**: version 2.0.0 reported -TdS = -3.87 and dG_eff = -14.90 kcal/mol. These were produced by `interaction_entropy_from_csv.py`
+  (now in `legacy/`), which used the wrong sign (-kT ln<exp(+dE/kT)>, always <= 0) and the total dG instead of the gas-phase interaction energy.
+  Correct (last 25% of the frames): -TdS = +10.72 kcal/mol (95% bootstrap interval +6.6 to +12.0), dG_eff = -0.31 kcal/mol (-4.5 to +0.8); all 201 frames:
+  +13.71 and +3.00 kcal/mol. No net favorable binding free energy.
+- **Per-residue decomposition**: the previous values (e.g. Asn268 -81.00 kcal/mol) were complex-only residue energies, not ligand contributions. Redone as
+  Delta = complex - receptor - ligand (201 frames): the ligand contributes -5.61 kcal/mol and no residue more than 0.6 kcal/mol; Asn239 never contacts the ligand.
+- **Ligand-site distances** recomputed with the minimum-image convention (previous values exceeded the largest possible distance in the box).
+- **Hydrogen bonds**: ligand-protein bonds only (the previous definition also counted ligand-water and intramolecular bonds).
+- **Docking cross-check**: Vina 1.1.2 and 1.2.5 share the same default scoring function (agreement = software reproducibility only). The independent
+  Vinardo scoring function did not reproduce the site. The site is about 1.4 nm from Cys124 and is not the L1/S3 pocket.
+- **Zn2+**: minimum-image distances for all five simulations; His179 coordinates through Nd1; the ion never returned to its site.
+- **Quinuclidine simulation** re-described as exploratory: protein topology with 2999 atoms (11 atoms of Leu289 missing, net charge +4.017 e), six Cl-, 14,381 waters,
+  ligand coupled to the solvent thermostat group.
+- **Methods details** from the .tpr/.mdp/.log files: velocity generation, thermostat groups, run lengths, restarts, GROMACS versions (quinuclidine: 2020.1; Replicate 4: 2018.1).
+- README: GROMACS 2018.1 was used for Replicate 4 only (not for the quinuclidine simulation).
+
+### Verified unchanged
+- PRIMA-1 protein topology (3010 atoms) and ligand topology match the .tpr files atom by atom; MM-PBSA terms (dG = -10.71 +- 2.77 kcal/mol) were reproduced.
+
+### Added
+- `analysis_v2/`, `mmpbsa/`, `results/`, `mdp/`, `topology/quinuclidine_exploratory/`, `legacy/`; `scripts/cross_validation/docking_vinardo.sh`; `CITATION.cff`.
+
+## [2.0.0] - 2026-09 (SUPERSEDED: several numbers below are corrected in 2.0.1)
 Following a desk rejection from JBSD (concerns: depth of analysis, novelty,
 rationale clarity), the following additional analyses and fixes were made.
 

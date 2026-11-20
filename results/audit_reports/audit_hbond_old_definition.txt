@@ -1,0 +1,30 @@
+[Run1]  /home/mahdieh/tp53_md_project/md.tpr  |  /home/mahdieh/tp53_md_project/run1_20ns/md_fixed.xtc
+     OLD definition (guess_hydrogens min charge 0.3, guess_acceptors charge <= -0.5; donor OR acceptor = ligand):
+        frames with >= 1 bond of any kind: 64.2 %  (ligand-protein 20.5 %, INTRAMOLECULAR ligand-ligand 12.7 %, other 47.4 %)
+        in 10-20 ns: any 71.7 %, ligand-protein 27.8 %, intramolecular 14.3 %
+     frames with >= 1 ligand-protein hydrogen bond: 50.0 % of all frames; 53.0 % in 10-20 ns
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):
+[Run2]  /home/mahdieh/tp53_md_project/md_run2.tpr  |  /home/mahdieh/tp53_md_project/run2_20ns/md_run2_fixed.xtc
+     OLD definition (guess_hydrogens min charge 0.3, guess_acceptors charge <= -0.5; donor OR acceptor = ligand):
+        frames with >= 1 bond of any kind: 58.7 %  (ligand-protein 11.1 %, INTRAMOLECULAR ligand-ligand 14.2 %, other 43.2 %)
+        in 10-20 ns: any 60.7 %, ligand-protein 3.0 %, intramolecular 15.0 %
+     frames with >= 1 ligand-protein hydrogen bond: 21.2 % of all frames; 1.9 % in 10-20 ns
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):
+[Run3]  /home/mahdieh/tp53_md_project/md_run3.tpr  |  /home/mahdieh/tp53_md_project/run3_20ns/md_run3_fixed.xtc
+     OLD definition (guess_hydrogens min charge 0.3, guess_acceptors charge <= -0.5; donor OR acceptor = ligand):
+        frames with >= 1 bond of any kind: 77.7 %  (ligand-protein 44.6 %, INTRAMOLECULAR ligand-ligand 9.3 %, other 46.2 %)
+        in 10-20 ns: any 67.0 %, ligand-protein 18.7 %, intramolecular 15.3 %
+     frames with >= 1 ligand-protein hydrogen bond: 50.6 % of all frames; 16.0 % in 10-20 ns
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):
+[Run4]  /home/mahdieh/tp53_md_project/run4_20ns/md_run4.tpr  |  /home/mahdieh/tp53_md_project/run4_20ns/md_run4_fixed.xtc
+     OLD definition (guess_hydrogens min charge 0.3, guess_acceptors charge <= -0.5; donor OR acceptor = ligand):
+        frames with >= 1 bond of any kind: 64.3 %  (ligand-protein 24.6 %, INTRAMOLECULAR ligand-ligand 10.8 %, other 41.2 %)
+        in 10-20 ns: any 62.1 %, ligand-protein 23.4 %, intramolecular 10.9 %
+     frames with >= 1 ligand-protein hydrogen bond: 36.7 % of all frames; 14.2 % in 10-20 ns
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):
+[NegCtrl]  /home/mahdieh/tp53_md_project/negative_control/v2_correct/md_negctrl.tpr  |  /home/mahdieh/tp53_md_project/negative_control/v2_correct/md_negctrl_final_fixed.xtc
+     OLD definition (guess_hydrogens min charge 0.3, guess_acceptors charge <= -0.5; donor OR acceptor = ligand):
+        frames with >= 1 bond of any kind: 0.1 %  (ligand-protein 0.1 %, INTRAMOLECULAR ligand-ligand 0.0 %, other 0.0 %)
+        in 10-20 ns: any 0.2 %, ligand-protein 0.2 %, intramolecular 0.0 %
+     frames with >= 1 ligand-protein hydrogen bond: 1.3 % of all frames; 0.4 % in 10-20 ns
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):

@@ -1,0 +1,107 @@
+==========================================================================================
+search box / settings in vina_config.txt
+==========================================================================================
+   receptor = receptor.pdbqt
+   ligand = PRIMA1.pdbqt
+   center_x = 2.869
+   center_y = -0.294
+   center_z = 31.059
+   size_x = 57.649
+   size_y = 49.494
+   size_z = 57.319
+   exhaustiveness = 32
+   num_modes = 20
+   out = docking_results.pdbqt
+   centre (2.869, -0.294, 31.059)  manuscript (2.869, -0.294, 31.059)  -> OK
+   size   (57.649, 49.494, 57.319)  manuscript (57, 49, 57)  -> DIFFERENT
+   exhaustiveness 32.0 (manuscript 32), num_modes 20.0 (manuscript: 20 poses)
+
+receptor: 1524 heavy atoms, residues 96-501 (195 residues)
+receptor residue names at the nine pocket numbers match the manuscript: yes
+
+==========================================================================================
+RUN 1 (primary): docking_results.pdbqt
+==========================================================================================
+  models: 20   heavy atoms of the ligand: 13
+  scores (kcal/mol): -4.50  -4.33  -4.22  -4.21  -4.13  -4.10  -4.07  -4.07  -4.07  -4.04  -4.03  -4.01 ...
+  Vina's own symmetry-aware RMSD to the best mode (REMARK lines of the pdbqt): l.b. <= 3.0 A in 8 of 20 models, u.b. <= 3.0 A in 6 of 20
+  log: AutoDock Vina v1.2.5
+  log score table: 19 rows (pdbqt has 20 models); the first 19 rows are identical to the pdbqt scores: NO (check which file belongs to which run)
+  note: the table of the log misses 1 row(s) of the pdbqt (my parser needs the standard 4-column rows; look at the end of the table in the log file)
+  heavy-atom RMSD of every pose to the top pose (A): 0.0 9.2 16.7 9.5 17.0 3.0 27.4 2.6 3.3 17.6 2.5 17.8 ...
+  poses within 3.0 A of the top pose (including itself): 6 of 20
+  greedy clusters (3.0 A, seeds in score order): 9
+     seed model  1  score -4.50  size 6
+     seed model  3  score -4.22  size 4
+     seed model  5  score -4.13  size 3
+     seed model  2  score -4.33  size 2
+     seed model  6  score -4.10  size 1
+  top-scoring pose belongs to the most populated cluster: yes
+
+  contact residues (any heavy atoms < 4.5 A):
+     pose 1 (score -4.50): 8 residues; manuscript pocket residues in contact: 8/9 [102, 104, 110, 111, 126, 131, 268, 269]
+        closest approach (A) of pose 1 to each manuscript pocket residue: Thr102:3.60  Gln104:4.25  Arg110:4.02  Leu111:3.30  Tyr126:4.20  Asn131:2.90  Asn268:3.09  Ser269:2.96  Phe270:4.61
+        closest approach of pose 1 to Cys124 SG: 13.63 A
+        closest approach of pose 1 to Cys277 SG: 24.47 A
+        all contact residues of pose 1: Thr102 Gln104 Arg110 Leu111 Tyr126 Asn131 Asn268 Ser269
+        extra residues not in the manuscript list: []
+        manuscript residues NOT in contact: [270]
+     pose 2 (score -4.33): 8 residues; manuscript pocket residues in contact: 3/9 [131, 269, 270]
+     pose 3 (score -4.22): 9 residues; manuscript pocket residues in contact: 0/9 []
+     pose 4 (score -4.21): 8 residues; manuscript pocket residues in contact: 3/9 [131, 269, 270]
+     pose 5 (score -4.13): 8 residues; manuscript pocket residues in contact: 0/9 []
+
+  SCAN: contact residues of pose 1 for different cut-offs
+   heavy atoms only:
+      cut-off 4.0 A:  5 residues  [102, 111, 131, 268, 269]
+      cut-off 4.5 A:  8 residues  [102, 104, 110, 111, 126, 131, 268, 269]
+      cut-off 5.0 A: 11 residues  [102, 104, 109, 110, 111, 113, 126, 131, 268, 269, 270]
+      cut-off 5.5 A: 12 residues  [102, 104, 109, 110, 111, 113, 126, 131, 267, 268, 269, 270]
+      cut-off 6.0 A: 13 residues  [102, 104, 109, 110, 111, 112, 113, 126, 131, 267, 268, 269, 270]
+      cut-offs (3.5-6.0 A, step 0.1) that give EXACTLY the nine manuscript residues: [4.7, 4.8, 4.9]
+   with polar H:
+      cut-off 4.0 A:  5 residues  [102, 111, 131, 268, 269]
+      cut-off 4.5 A:  9 residues  [102, 104, 110, 111, 126, 131, 268, 269, 270]
+      cut-off 5.0 A: 11 residues  [102, 104, 109, 110, 111, 113, 126, 131, 268, 269, 270]
+      cut-off 5.5 A: 12 residues  [102, 104, 109, 110, 111, 113, 126, 131, 267, 268, 269, 270]
+      cut-off 6.0 A: 14 residues  [100, 102, 104, 109, 110, 111, 112, 113, 126, 131, 267, 268, 269, 270]
+      cut-offs (3.5-6.0 A, step 0.1) that give EXACTLY the nine manuscript residues: [4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9]
+
+==========================================================================================
+RUN 2 (second engine): /home/mahdieh/tp53_md_project_SecondLaptop/gam7_docking_v2/PRIMA1_docked_vina112.pdbqt
+==========================================================================================
+  models: 20   heavy atoms of the ligand: 13
+  scores (kcal/mol): -4.50  -4.30  -4.20  -4.20  -4.10  -4.10  -4.10  -4.10  -4.10  -4.00  -4.00  -4.00 ...
+  Vina's own symmetry-aware RMSD to the best mode (REMARK lines of the pdbqt): l.b. <= 3.0 A in 8 of 20 models, u.b. <= 3.0 A in 5 of 20
+  log: # If you used AutoDock Vina in your work, please cite:          #
+  log score table: 20 rows (pdbqt has 20 models); the first 20 rows are identical to the pdbqt scores: yes
+  heavy-atom RMSD of every pose to the top pose (A): 0.0 9.2 9.5 16.6 16.7 17.1 2.6 27.5 2.6 16.6 2.7 18.0 ...
+  poses within 3.0 A of the top pose (including itself): 5 of 20
+  greedy clusters (3.0 A, seeds in score order): 9
+     seed model  1  score -4.50  size 5
+     seed model  4  score -4.20  size 4
+     seed model  2  score -4.30  size 2
+     seed model  5  score -4.10  size 2
+     seed model 12  score -4.00  size 2
+  top-scoring pose belongs to the most populated cluster: yes
+
+  contact residues (any heavy atoms < 4.5 A):
+     pose 1 (score -4.50): 8 residues; manuscript pocket residues in contact: 8/9 [102, 104, 110, 111, 126, 131, 268, 269]
+        closest approach (A) of pose 1 to each manuscript pocket residue: Thr102:3.62  Gln104:4.20  Arg110:4.02  Leu111:3.31  Tyr126:4.17  Asn131:2.91  Asn268:3.11  Ser269:3.02  Phe270:4.65
+        closest approach of pose 1 to Cys124 SG: 13.64 A
+        closest approach of pose 1 to Cys277 SG: 24.48 A
+        all contact residues of pose 1: Thr102 Gln104 Arg110 Leu111 Tyr126 Asn131 Asn268 Ser269
+        extra residues not in the manuscript list: []
+        manuscript residues NOT in contact: [270]
+     pose 2 (score -4.30): 8 residues; manuscript pocket residues in contact: 3/9 [131, 269, 270]
+     pose 3 (score -4.20): 8 residues; manuscript pocket residues in contact: 3/9 [131, 269, 270]
+     pose 4 (score -4.20): 9 residues; manuscript pocket residues in contact: 0/9 []
+     pose 5 (score -4.10): 10 residues; manuscript pocket residues in contact: 0/9 []
+
+==========================================================================================
+COMPARISON of the two runs
+==========================================================================================
+  top scores: -4.50 vs -4.50
+  heavy-atom RMSD between the two top poses: 0.06 A
+  scores of the first 10 poses: -4.50/-4.50 | -4.33/-4.30 | -4.22/-4.20 | -4.21/-4.20 | -4.13/-4.10 | -4.10/-4.10 | -4.07/-4.10 | -4.07/-4.10 | -4.07/-4.10 | -4.04/-4.00
+  (identical scores AND poses are expected if both versions use the same scoring function; that would be a reproducibility check of the software, not independent validation)

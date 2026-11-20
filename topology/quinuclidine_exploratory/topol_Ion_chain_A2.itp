@@ -1,0 +1,33 @@
+;
+;	File 'topol_Ion_chain_A2.itp' was generated
+;	By user: unknown (1000)
+;	On host: DESKTOP-C45O51B
+;	At date: Thu Aug  6 10:38:29 2026
+;
+;	This is a include topology file
+;
+;	Created by:
+;	            :-) GROMACS - gmx pdb2gmx, 2020.1-Ubuntu-2020.1-1 (-:
+;	
+;	Executable:   /usr/bin/gmx
+;	Data prefix:  /usr
+;	Working dir:  /home/mahdieh/tp53_md_project
+;	Command line:
+;	  gmx pdb2gmx -f protein_no_cys124.pdb -o protein.gro -p topol.top -water tip3p -ff amber99sb-ildn -ignh
+;	Force field was read from the standard GROMACS share directory.
+;
+
+[ moleculetype ]
+; Name            nrexcl
+Ion_chain_A2        3
+
+[ atoms ]
+;   nr       type  resnr residue  atom   cgnr     charge       mass  typeB    chargeB      massB
+; residue 501 ZN  rtp ZN   q +2.0
+     1         Zn    501     ZN     ZN      1          2       65.4   ; qtot 2
+
+; Include Position restraint file
+#ifdef POSRES
+#include "posre_Ion_chain_A2.itp"
+#endif
+

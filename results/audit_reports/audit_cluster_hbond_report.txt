@@ -1,0 +1,146 @@
+
+====================================================================================================
+[Run1]  /home/mahdieh/tp53_md_project/md.tpr  |  /home/mahdieh/tp53_md_project/run1_20ns/md_fixed.xtc
+====================================================================================================
+  frames used: 2001 (up to 20 ns; dropped 0 beyond tmax, 0 duplicate, 0 out of order)
+
+  A. GROMOS clustering, C-alpha / backbone, cut-off 0.15 nm, every 1-th used frame
+     C-alpha  :  12 clusters (cut-off 0.15 nm, 2001 frames) | largest 1046 = 52.3 % | top 5 sizes [1046, 626, 83, 69, 61] | single-frame clusters 2 | mean/median pairwise RMSD 0.178/0.183 nm
+                manuscript: 35 clusters  ->  DIFFERENT
+                manuscript: largest cluster 16.3 % of the frames  ->  DIFFERENT
+                cluster 1: 1046 frames, first at 4.64 ns, last at 19.51 ns, centre frame at 9.89 ns
+                cluster 2: 626 frames, first at 0.00 ns, last at 8.20 ns, centre frame at 4.62 ns
+                cluster 3: 83 frames, first at 16.00 ns, last at 19.52 ns, centre frame at 18.86 ns
+     backbone :  13 clusters (cut-off 0.15 nm, 2001 frames) | largest 1051 = 52.5 % | top 5 sizes [1051, 642, 109, 69, 68] | single-frame clusters 0 | mean/median pairwise RMSD 0.177/0.181 nm
+                cluster 1: 1051 frames, first at 7.92 ns, last at 19.44 ns, centre frame at 13.87 ns
+                cluster 2: 642 frames, first at 0.00 ns, last at 8.08 ns, centre frame at 4.62 ns
+                cluster 3: 109 frames, first at 18.38 ns, last at 20.00 ns, centre frame at 19.23 ns
+
+  B. hydrogen bonds between UNL (28 atoms) and the protein (d(D-A) < 3.5 A, angle > 150 deg)
+     frames with >= 1 ligand-protein hydrogen bond: 50.0 % of all frames; 53.0 % in 10-20 ns
+     number of simultaneous hydrogen bonds: mean 0.54 +- 0.58 (max 3); 10-20 ns mean 0.57
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):
+        Leu111  - O1    21.5 %
+        Ser269  - O1     9.2 %
+        Leu111  - O2     4.8 %
+        Asn268  - O3     3.9 %
+        Asn268  - N1     3.2 %
+        Phe113  - O1     2.2 %
+        Leu111  - O3     1.8 %
+        Phe113  - O2     1.2 %
+
+====================================================================================================
+[Run2]  /home/mahdieh/tp53_md_project/md_run2.tpr  |  /home/mahdieh/tp53_md_project/run2_20ns/md_run2_fixed.xtc
+====================================================================================================
+  frames used: 2001 (up to 20 ns; dropped 18 beyond tmax, 0 duplicate, 0 out of order)
+
+  A. GROMOS clustering, C-alpha / backbone, cut-off 0.15 nm, every 1-th used frame
+     C-alpha  :   6 clusters (cut-off 0.15 nm, 2001 frames) | largest 1769 = 88.4 % | top 5 sizes [1769, 131, 64, 23, 8] | single-frame clusters 0 | mean/median pairwise RMSD 0.150/0.149 nm
+                manuscript: 24 clusters  ->  DIFFERENT
+                cluster 1: 1769 frames, first at 0.35 ns, last at 19.85 ns, centre frame at 10.51 ns
+                cluster 2: 131 frames, first at 14.52 ns, last at 20.00 ns, centre frame at 18.03 ns
+                cluster 3: 64 frames, first at 0.00 ns, last at 15.43 ns, centre frame at 1.17 ns
+     backbone :   7 clusters (cut-off 0.15 nm, 2001 frames) | largest 1814 = 90.7 % | top 5 sizes [1814, 91, 65, 22, 3] | single-frame clusters 0 | mean/median pairwise RMSD 0.149/0.148 nm
+                cluster 1: 1814 frames, first at 0.35 ns, last at 19.88 ns, centre frame at 10.51 ns
+                cluster 2: 91 frames, first at 17.00 ns, last at 20.00 ns, centre frame at 17.39 ns
+                cluster 3: 65 frames, first at 0.00 ns, last at 15.44 ns, centre frame at 0.79 ns
+
+  B. hydrogen bonds between UNL (28 atoms) and the protein (d(D-A) < 3.5 A, angle > 150 deg)
+     frames with >= 1 ligand-protein hydrogen bond: 21.2 % of all frames; 1.9 % in 10-20 ns
+     number of simultaneous hydrogen bonds: mean 0.22 +- 0.44 (max 2); 10-20 ns mean 0.02
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):
+        Leu111  - O2     8.6 %
+        Ser269  - O1     4.2 %
+        Ser269  - O3     1.8 %
+        Ser269  - O2     1.3 %
+        Phe113  - O2     1.1 %
+        Leu111  - O1     1.1 %
+        Asn131  - O3     0.9 %
+        Phe113  - O3     0.5 %
+
+====================================================================================================
+[Run3]  /home/mahdieh/tp53_md_project/md_run3.tpr  |  /home/mahdieh/tp53_md_project/run3_20ns/md_run3_fixed.xtc
+====================================================================================================
+  frames used: 2001 (up to 20 ns; dropped 14 beyond tmax, 0 duplicate, 0 out of order)
+
+  A. GROMOS clustering, C-alpha / backbone, cut-off 0.15 nm, every 1-th used frame
+     C-alpha  :   6 clusters (cut-off 0.15 nm, 2001 frames) | largest 1562 = 78.1 % | top 5 sizes [1562, 326, 101, 10, 1] | single-frame clusters 2 | mean/median pairwise RMSD 0.153/0.154 nm
+                manuscript: 26 clusters  ->  DIFFERENT
+                cluster 1: 1562 frames, first at 0.00 ns, last at 19.88 ns, centre frame at 12.26 ns
+                cluster 2: 326 frames, first at 14.06 ns, last at 20.00 ns, centre frame at 17.13 ns
+                cluster 3: 101 frames, first at 0.12 ns, last at 9.46 ns, centre frame at 3.58 ns
+     backbone :   8 clusters (cut-off 0.15 nm, 2001 frames) | largest 1578 = 78.9 % | top 5 sizes [1578, 321, 91, 7, 1] | single-frame clusters 4 | mean/median pairwise RMSD 0.152/0.154 nm
+                cluster 1: 1578 frames, first at 0.00 ns, last at 19.89 ns, centre frame at 12.26 ns
+                cluster 2: 321 frames, first at 14.06 ns, last at 20.00 ns, centre frame at 17.13 ns
+                cluster 3: 91 frames, first at 0.12 ns, last at 9.46 ns, centre frame at 3.09 ns
+
+  B. hydrogen bonds between UNL (28 atoms) and the protein (d(D-A) < 3.5 A, angle > 150 deg)
+     frames with >= 1 ligand-protein hydrogen bond: 50.6 % of all frames; 16.0 % in 10-20 ns
+     number of simultaneous hydrogen bonds: mean 0.72 +- 0.79 (max 3); 10-20 ns mean 0.19
+     manuscript: 77.4 % of frames  ->  DIFFERENT
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):
+        Leu111  - O1    40.3 %
+        Gln104  - O2    21.7 %
+        Arg110  - O3     3.1 %
+        Asn131  - O3     2.1 %
+        Asn268  - O2     1.0 %
+        Arg110  - O2     0.8 %
+        Asn131  - N1     0.5 %
+        Lys164  - O3     0.4 %
+
+====================================================================================================
+[Run4]  /home/mahdieh/tp53_md_project/run4_20ns/md_run4.tpr  |  /home/mahdieh/tp53_md_project/run4_20ns/md_run4_fixed.xtc
+====================================================================================================
+  frames used: 2001 (up to 20 ns; dropped 0 beyond tmax, 0 duplicate, 0 out of order)
+
+  A. GROMOS clustering, C-alpha / backbone, cut-off 0.15 nm, every 1-th used frame
+     C-alpha  :   5 clusters (cut-off 0.15 nm, 2001 frames) | largest 1838 = 91.9 % | top 5 sizes [1838, 89, 40, 31, 3] | single-frame clusters 0 | mean/median pairwise RMSD 0.146/0.143 nm
+                cluster 1: 1838 frames, first at 0.00 ns, last at 20.00 ns, centre frame at 18.07 ns
+                cluster 2: 89 frames, first at 0.05 ns, last at 6.01 ns, centre frame at 5.28 ns
+                cluster 3: 40 frames, first at 0.42 ns, last at 1.12 ns, centre frame at 0.42 ns
+     backbone :   7 clusters (cut-off 0.15 nm, 2001 frames) | largest 1831 = 91.5 % | top 5 sizes [1831, 96, 38, 31, 3] | single-frame clusters 2 | mean/median pairwise RMSD 0.147/0.143 nm
+                cluster 1: 1831 frames, first at 0.00 ns, last at 20.00 ns, centre frame at 18.07 ns
+                cluster 2: 96 frames, first at 0.42 ns, last at 6.08 ns, centre frame at 5.99 ns
+                cluster 3: 38 frames, first at 0.05 ns, last at 1.12 ns, centre frame at 0.84 ns
+
+  B. hydrogen bonds between UNL (28 atoms) and the protein (d(D-A) < 3.5 A, angle > 150 deg)
+     frames with >= 1 ligand-protein hydrogen bond: 36.7 % of all frames; 14.2 % in 10-20 ns
+     number of simultaneous hydrogen bonds: mean 0.43 +- 0.60 (max 2); 10-20 ns mean 0.14
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):
+        Leu111  - O1    18.4 %
+        Ser269  - O3     5.6 %
+        Ser269  - O2     5.4 %
+        Asn131  - O2     4.2 %
+        Asn131  - O3     3.7 %
+        Asn131  - N1     1.6 %
+        Ser269  - O1     0.9 %
+        Asn268  - O1     0.9 %
+
+====================================================================================================
+[NegCtrl]  /home/mahdieh/tp53_md_project/negative_control/v2_correct/md_negctrl.tpr  |  /home/mahdieh/tp53_md_project/negative_control/v2_correct/md_negctrl_final_fixed.xtc
+====================================================================================================
+  frames used: 2001 (up to 20 ns; dropped 0 beyond tmax, 0 duplicate, 0 out of order)
+
+  A. GROMOS clustering, C-alpha / backbone, cut-off 0.15 nm, every 1-th used frame
+     C-alpha  :   6 clusters (cut-off 0.15 nm, 2001 frames) | largest 1850 = 92.5 % | top 5 sizes [1850, 107, 40, 2, 1] | single-frame clusters 2 | mean/median pairwise RMSD 0.141/0.140 nm
+                cluster 1: 1850 frames, first at 0.21 ns, last at 20.00 ns, centre frame at 9.68 ns
+                cluster 2: 107 frames, first at 0.00 ns, last at 5.87 ns, centre frame at 0.24 ns
+                cluster 3: 40 frames, first at 6.62 ns, last at 18.05 ns, centre frame at 6.70 ns
+     backbone :   6 clusters (cut-off 0.15 nm, 2001 frames) | largest 1896 = 94.8 % | top 5 sizes [1896, 62, 38, 3, 1] | single-frame clusters 2 | mean/median pairwise RMSD 0.139/0.137 nm
+                cluster 1: 1896 frames, first at 0.21 ns, last at 20.00 ns, centre frame at 9.68 ns
+                cluster 2: 62 frames, first at 0.00 ns, last at 5.60 ns, centre frame at 0.22 ns
+                cluster 3: 38 frames, first at 5.82 ns, last at 17.60 ns, centre frame at 6.70 ns
+
+  B. hydrogen bonds between QNC (21 atoms) and the protein (d(D-A) < 3.5 A, angle > 150 deg)
+     frames with >= 1 ligand-protein hydrogen bond: 1.3 % of all frames; 0.4 % in 10-20 ns
+     number of simultaneous hydrogen bonds: mean 0.01 +- 0.12 (max 2); 10-20 ns mean 0.00
+     most persistent pairs (protein residue - ligand atom; % of frames with that bond):
+        Leu264  - N1     0.6 %
+        Gln104  - N1     0.4 %
+        Gly105  - N1     0.1 %
+        Asn263  - N1     0.1 %
+        Gly187  - N1     0.0 %
+
+summary written: audit_cluster_hbond_summary.csv
+
+Note: the number of GROMOS clusters depends on the atom set, the cut-off, the frame set and tie-breaking; if it differs from the manuscript, `gmx cluster -method gromos -cutoff 0.15` on the same frames is the reference (your cluster_run1.log shows what was used).

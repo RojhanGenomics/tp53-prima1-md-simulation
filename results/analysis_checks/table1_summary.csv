@@ -1,0 +1,6 @@
+system,frames,t_end_ns,protein_atoms,final_com_mic_nm,mean_com_mic_nm,sd_com_mic_nm,max_com_mic_nm,final_min_heavy_pocket_nm,pct_contact_all,pct_contact_window,last_contact_ns,first_stable_exit_ns,longest_contact_ns,n_exits
+Run1,2001,20,3010,0.4231,0.3771,0.1344,1.023,0.2873,100,100,20,nan,20.01,0
+Run2,2001,20,3010,4.087,1.762,1.578,6.054,2.801,52.02,4.396,15.63,10.44,9.97,8
+Run3,2001,20,3010,4.53,1.055,1.055,4.926,3.508,68.82,37.66,16.48,14.62,12.31,8
+Run4,2001,20,3010,0.3292,0.41,0.08836,0.8352,0.3027,100,100,20,nan,20.01,0
+NegCtrl,2001,20,2999,2.124,2.813,1.586,6.273,1.068,22.79,23.78,17.8,3.39,1.13,19

@@ -1,0 +1,7 @@
+*:Zone.Identifier
+*.trr
+*.xtc
+*.cpt
+*.edr
+__pycache__/
+figure_data/
